@@ -20,7 +20,8 @@ OUTPUT_PATH = Path("captures/development/dev_capture.pcap")
 
 def create_beacon(timestamp):
     packet = (
-        RadioTap() / Dot11(
+        RadioTap()
+        / Dot11(
             type=0,
             subtype=8,
             addr1=BROADCAST_MAC,
@@ -35,6 +36,42 @@ def create_beacon(timestamp):
     return packet
 
 
+def create_deauth(timestamp, reason=3):
+    packet = (
+        RadioTap()
+        / Dot11(
+            type=0,
+            subtype=12,
+            addr1=CLIENT_MAC,
+            addr2=AP_MAC,
+            addr3=AP_MAC
+        )
+        / Dot11Deauth(reason=reason)
+    )
+
+    packet.time = timestamp
+
+    return packet
+
+
+def create_disassoc(timestamp, reason=8):
+    packet = (
+        RadioTap()
+        / Dot11(
+            type=0,
+            subtype=10,
+            addr1=CLIENT_MAC,
+            addr2=AP_MAC,
+            addr3=AP_MAC
+        )
+        / Dot11Disas(reason=reason)
+    )
+
+    packet.time = timestamp
+
+    return packet
+
+
 def main():
     packets = []
 
@@ -42,6 +79,15 @@ def main():
     for i in range(10):
         timestamp = START_TIME + (i * 0.1)
         packets.append(create_beacon(timestamp))
+
+
+    # Generate sample deauth frames
+    packets.append(create_deauth(START_TIME + 2.0))
+    packets.append(create_deauth(START_TIME + 4.0))
+
+    # Generate sample disassoc frames
+    packets.append(create_disassoc(START_TIME + 6.0))
+    packets.append(create_disassoc(START_TIME + 8.0))
 
     # Ensure output directory exists
     OUTPUT_PATH.parent.mkdir(parents=True, exist_ok=True)
