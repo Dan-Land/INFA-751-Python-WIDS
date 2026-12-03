@@ -1,0 +1,6 @@
+{
+    "threshold": 5,
+    "window_size": 2.0,
+    "observation_duration": null,
+    "monitored_bssids": null
+}
