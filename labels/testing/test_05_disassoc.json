@@ -1,0 +1,191 @@
+{
+    "capture": "test_05_disassoc.pcap",
+    "dataset": "testing",
+    "scenario": "05_disassoc",
+    "random_seed": 1755,
+    "observation_duration": 60,
+    "monitored_bssids": [
+        "02:00:00:00:00:01"
+    ],
+    "total_packets": 625,
+    "relevant_packets": 25,
+    "benign_frames": 3,
+    "suspicious_frames": 22,
+    "labels": [
+        {
+            "packet_number": 151,
+            "relative_time": 14.904027,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "benign"
+        },
+        {
+            "packet_number": 305,
+            "relative_time": 30.26635,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "benign"
+        },
+        {
+            "packet_number": 307,
+            "relative_time": 30.300813,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 308,
+            "relative_time": 30.311398,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 309,
+            "relative_time": 30.317381,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 310,
+            "relative_time": 30.324196,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 311,
+            "relative_time": 30.350435,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 312,
+            "relative_time": 30.380638,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 314,
+            "relative_time": 30.414858,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 316,
+            "relative_time": 30.504632,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 317,
+            "relative_time": 30.520559,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 318,
+            "relative_time": 30.531496,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 319,
+            "relative_time": 30.571883,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 320,
+            "relative_time": 30.581366,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 324,
+            "relative_time": 30.827546,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 325,
+            "relative_time": 30.841583,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 327,
+            "relative_time": 30.900549,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 328,
+            "relative_time": 30.943728,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 332,
+            "relative_time": 31.223906,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 334,
+            "relative_time": 31.344895,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 335,
+            "relative_time": 31.379309,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 337,
+            "relative_time": 31.406621,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 339,
+            "relative_time": 31.513113,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 341,
+            "relative_time": 31.699291,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 480,
+            "relative_time": 45.481386,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "benign"
+        }
+    ]
+}

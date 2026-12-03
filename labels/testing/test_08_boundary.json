@@ -1,0 +1,107 @@
+{
+    "capture": "test_08_boundary.pcap",
+    "dataset": "testing",
+    "scenario": "08_boundary",
+    "random_seed": 1758,
+    "observation_duration": 60,
+    "monitored_bssids": [
+        "02:00:00:00:00:01"
+    ],
+    "total_packets": 613,
+    "relevant_packets": 13,
+    "benign_frames": 3,
+    "suspicious_frames": 10,
+    "labels": [
+        {
+            "packet_number": 151,
+            "relative_time": 14.97462,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "benign"
+        },
+        {
+            "packet_number": 198,
+            "relative_time": 19.557395,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Deauthentication",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 200,
+            "relative_time": 19.674985,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Deauthentication",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 201,
+            "relative_time": 19.678167,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Deauthentication",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 203,
+            "relative_time": 19.726925,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 205,
+            "relative_time": 19.849115,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 209,
+            "relative_time": 20.123544,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Deauthentication",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 210,
+            "relative_time": 20.18955,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 212,
+            "relative_time": 20.22172,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 213,
+            "relative_time": 20.255785,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Deauthentication",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 216,
+            "relative_time": 20.448633,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Deauthentication",
+            "ground_truth": "suspicious"
+        },
+        {
+            "packet_number": 313,
+            "relative_time": 30.021873,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Deauthentication",
+            "ground_truth": "benign"
+        },
+        {
+            "packet_number": 466,
+            "relative_time": 45.252497,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Deauthentication",
+            "ground_truth": "benign"
+        }
+    ]
+}

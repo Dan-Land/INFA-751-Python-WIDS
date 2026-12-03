@@ -1,0 +1,15 @@
+{
+    "capture": "dev_01_background.pcap",
+    "dataset": "development",
+    "scenario": "01_background",
+    "random_seed": 751,
+    "observation_duration": 60,
+    "monitored_bssids": [
+        "02:00:00:00:00:01"
+    ],
+    "total_packets": 600,
+    "relevant_packets": 0,
+    "benign_frames": 0,
+    "suspicious_frames": 0,
+    "labels": []
+}

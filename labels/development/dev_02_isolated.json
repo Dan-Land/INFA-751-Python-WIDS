@@ -1,0 +1,44 @@
+{
+    "capture": "dev_02_isolated.pcap",
+    "dataset": "development",
+    "scenario": "02_isolated",
+    "random_seed": 752,
+    "observation_duration": 60,
+    "monitored_bssids": [
+        "02:00:00:00:00:01"
+    ],
+    "total_packets": 604,
+    "relevant_packets": 4,
+    "benign_frames": 4,
+    "suspicious_frames": 0,
+    "labels": [
+        {
+            "packet_number": 122,
+            "relative_time": 12.016438,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Deauthentication",
+            "ground_truth": "benign"
+        },
+        {
+            "packet_number": 247,
+            "relative_time": 24.484975,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "benign"
+        },
+        {
+            "packet_number": 362,
+            "relative_time": 35.893563,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "benign"
+        },
+        {
+            "packet_number": 488,
+            "relative_time": 48.398177,
+            "bssid": "02:00:00:00:00:01",
+            "frame_type": "Disassociation",
+            "ground_truth": "benign"
+        }
+    ]
+}
